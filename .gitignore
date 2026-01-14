@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Pytest cache
+.pytest_cache/
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs and runtime
+*.log
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+
+# ignore local model artifacts if you don't want them tracked (optional)
+# models/
+
+# Ignore compiled C extensions
+*.so

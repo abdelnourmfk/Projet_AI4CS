@@ -1,0 +1,12 @@
+import random
+
+def generate_logs():
+    normal_commands = ["user login", "file read", "file write", "logout", "auth success"]
+    anomalous_commands = ["sudo rm -rf /", "nc -l", "chmod 777 /etc/passwd", "kill -9 1"]
+
+    logs_normal = [random.choice(normal_commands) for _ in range(1000)]
+    logs_anomalous = [random.choice(anomalous_commands) for _ in range(50)]
+
+    logs = logs_normal + logs_anomalous
+    labels = [0]*len(logs_normal) + [1]*len(logs_anomalous)
+    return logs, labels
